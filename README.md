@@ -1,5 +1,5 @@
 
-<h1 align="left">#Nebula Webhook (unofficial)</h1>
+<h1 align="left">Nebula Webhook (unofficial)</h1>
 
 ###
 
